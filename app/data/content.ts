@@ -26,7 +26,7 @@ export const hero = {
   sub: [
     { text: "Software Engineer II at " },
     { text: "JPMorgan Chase", strong: true },
-    { text: ", after five years at " },
+    { text: ", after four years at " },
     { text: "Fiserv", strong: true },
     {
       text:
@@ -47,7 +47,7 @@ export const about = {
       { text: "JPMorgan Chase", strong: true },
       {
         text:
-          ", and before that five years at Fiserv (intern to full-time engineer), one of the world's largest fintech companies. I've worked across the full stack — frontend dashboards, backend APIs, cloud deployments, and everything in between.",
+          ", and before that four years at Fiserv (intern to full-time engineer), one of the world's largest fintech companies. I've worked across the full stack — frontend dashboards, backend APIs, cloud deployments, and everything in between.",
       },
     ],
     [
@@ -109,34 +109,39 @@ export const experience: ExperienceItem[] = [
     dates: "March 2026 — Present",
     badge: { label: "Full-time", kind: "ft" },
     role: "Software Engineer II",
-    // TODO(Nikhil): paste the JPMorgan bullets from resume-current.md here.
-    // Left empty on purpose so nothing unverified appears on the live site.
-    points: [],
-  },
-  {
-    company: "Fiserv",
-    dates: "June 2023 — 2026",
-    badge: { label: "Full-time", kind: "ft" },
-    role: "Software Engineer",
     points: [
-      "Managed CI/CD pipelines for 20 production applications and led vulnerability management with Fortify and Sonatype, ensuring security compliance across fintech platforms.",
-      "Built the Event Monitoring Tool (EMT) using React.js and Flask — a centralized dashboard that gives engineers real-time visibility into EFT platform issues, cutting resolution times and reducing client impact.",
-      "Developed the NOR CWSI GUI for the Network Management team to upload and process VisaNet BIN reports, tightening data consistency and keeping the business compliant.",
-      "Managed Kafka topics handling real-time financial data streams across EFT platforms — making sure the right data gets to the right place, fast.",
-      "Designed standardized Red Hat OpenShift deployment templates and improved Jenkins pipelines, making release management smoother for the whole team.",
-      "Worked directly with Oracle databases — writing and optimizing stored procedures and data retrieval queries for high-volume fintech workloads.",
+      "Delivered an end-to-end REST API integration across two customer-support applications, coordinating with the separate teams that owned each application and the embedded module, with error handling and retry support.",
+      "Built role-based access for the customer-verification step that 50+ call specialists complete before reaching account data, restricting PCI information to verified callers.",
+      "Partnered with a product manager and the call specialists who use the application to gather requirements and iterate; demoed the verification screen to business stakeholders across each user scenario.",
+      "Brought Card and Retail portfolio data into the support experience through account APIs: account-type detection, identifiers, status indicators, and portfolio-specific account lists.",
+      "Deployed API services through Jenkins and Spinnaker pipelines and added component tests across React UI and Java API services.",
+      "Take monthly 12–13 hour production-support shifts monitoring Control-M batch jobs and troubleshooting live issues on Unix servers; defined Splunk alerts for customer-information workflows.",
     ],
   },
   {
     company: "Fiserv",
-    dates: "June 2021 — May 2023",
+    dates: "June 2022 — March 2026 (part-time through May 2023)",
+    badge: { label: "Full-time", kind: "ft" },
+    role: "Software Engineer",
+    points: [
+      "Worked with the Network Management team to replace a script-based process with a React GUI for uploading, processing, and visualizing VisaNet BIN reports run twice a month, improving data consistency and regulatory compliance.",
+      "Helped build a centralized Event Monitoring Tool (React, Flask) with 5–10 regular users to track issues across EFT platforms and support faster resolution.",
+      "Built and maintained production applications on both Java/Spring Boot and Python/Flask, choosing the framework to fit each application.",
+      "Managed Kafka topics for real-time fintech data flows and supported integrations across services.",
+      "Managed CI/CD for 20 Java and Python applications: standardized OpenShift templates, improved Jenkins pipelines, and supported release management through Jira.",
+      "Remediated application security findings with Fortify and Sonatype, and worked with Oracle stored procedures and DDL/DML operations to optimize storage and retrieval.",
+    ],
+  },
+  {
+    company: "Fiserv",
+    dates: "June 2021 — Aug 2021",
     badge: { label: "Internship", kind: "int" },
     role: "Software Engineer Intern",
     points: [
-      "Contributed to an internal Audit GUI built on React.js and Spring Boot microservices — giving finance teams a clear view of transaction history and audit trails.",
-      "Embedded in Agile development cycles (CPT, SCRUM, DT) from day one — attending standups, sprint planning, and retrospectives alongside the full engineering team.",
-      "Set up and troubleshot test environments across PEN, SONA, and QA, keeping the team unblocked during development and release cycles.",
-      "Delivered measurable backend performance improvements using Spring Cache, reducing redundant database calls on frequently-accessed endpoints.",
+      "Helped develop an internal audit GUI using React and Spring Boot microservices for transaction tracking.",
+      "Participated in Agile team meetings and contributed to development cycles.",
+      "Installed and troubleshot test environments.",
+      "Explored Spring Cache to improve database query efficiency.",
     ],
   },
   {
@@ -146,7 +151,7 @@ export const experience: ExperienceItem[] = [
     role: "Market Research Intern",
     points: [
       "Collected and structured U.S. and Mexico market data by building scrapers against the Yelp Fusion API.",
-      "Automated Salesforce data uploads using CSV pipelines, saving the team hours of manual data entry per week.",
+      "Uploaded and managed client data in Salesforce using CSV imports with duplicate checks.",
     ],
   },
 ];
