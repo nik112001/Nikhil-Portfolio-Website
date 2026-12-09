@@ -22,28 +22,23 @@ export default function Home() {
       <main className="main">
         {/* ── HERO ── */}
         <section className="section hero" id="hero">
-          <div className="hero-pre">
-            {hero.pre} <span>{hero.preHighlight}</span>
+          <div className="hero-id">
+            <p className="hero-name">
+              {profile.firstName} <span>{profile.lastName}</span>
+            </p>
+            <p className="hero-intro">{hero.intro}</p>
           </div>
-          <h1>
-            {profile.firstName}
-            <span className="line2">{profile.lastName}.</span>
-          </h1>
-          <p className="hero-sub">
-            <RichText segments={hero.sub} />
+          <h1 className="hero-headline">{hero.headline}</h1>
+          <p className="hero-proof">
+            <RichText segments={hero.proof} />
           </p>
           <div className="hero-btns">
-            <a href="#experience" className="btn btn-accent">
-              See my work
+            <a href={hero.resume.href} download={hero.resume.fileName} className="btn btn-accent">
+              {hero.resume.label}
             </a>
-            <a href="#contact" className="btn btn-ghost">
-              Get in touch
+            <a href={hero.projectsCta.href} className="btn btn-ghost">
+              {hero.projectsCta.label}
             </a>
-          </div>
-          <div className="hero-chips">
-            {hero.chips.map((chip) => (
-              <span key={chip} className="chip">{chip}</span>
-            ))}
           </div>
         </section>
 

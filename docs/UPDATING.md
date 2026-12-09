@@ -24,7 +24,8 @@ shows in the footer so visitors can see the site is maintained.
 |---|---|---|
 | Loop 1 (`hcp-event-tracker`) milestones | Each milestone (spec done, first working flow, demo/readout) — roughly every 1–2 weeks while building | `projects[0]` description + `status` (`In progress` → `Complete`) |
 | New portfolio projects (Loop 2, …) | When the repo has a README and something runnable | add to top of `projects` |
-| Resume bullets (JPMorgan especially) | Whenever `resume-current.md` changes; at minimum monthly during the search | `experience[].points` |
+| Resume bullets (JPMorgan especially) | Whenever `resume-current.md` changes; at minimum monthly during the search | `experience[].points`, `hero.proof` |
+| Resume PDF (hero "Download resume") | Whenever `resume-current.md` changes. Regenerate with `python3 scripts/build_resume.py path/to/resume-current.md public/Nikhil_Kotta_Resume.pdf` (needs `pip install reportlab`) (email only, no phone) | `public/Nikhil_Kotta_Resume.pdf` |
 | Certifications | AWS Solutions Architect – Associate exam **Feb 13, 2027** — update the day you pass | `about.cards` (move from "In progress" to "Certification"), `profile.metaDescription`, hero text |
 | Skills | When a new tool shows up on the resume *and* in a project repo | `skills` |
 | Positioning / status line | When target roles or availability change | `profile.status`, `profile.sidebarRole`, `contact.intro` |

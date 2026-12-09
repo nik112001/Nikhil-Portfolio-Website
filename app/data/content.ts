@@ -20,24 +20,21 @@ export const profile = {
 };
 
 export const hero = {
-  pre: "// software_engineer.exe —",
-  preHighlight: "currently running at JPMorgan Chase",
-  // Paragraph segments; `strong: true` renders bold
-  sub: [
-    { text: "Software Engineer II at " },
-    { text: "JPMorgan Chase", strong: true },
-    { text: ", after four years at " },
-    { text: "Fiserv", strong: true },
+  // Line under the name: who he is right now
+  intro: "Software Engineer II at JPMorgan Chase, previously four years at Fiserv. Looking for Solutions and Forward Deployed Engineering roles in New York.",
+  // Main headline (the h1)
+  headline: "I scope messy workflows with the people who run them, then build and ship the system.",
+  // One proof line, taken from the resume. Keep it truthful to resume-current.md.
+  proof: [
+    { text: "At JPMorgan Chase I built role-based access for the " },
+    { text: "customer-verification step that 50+ call specialists complete", strong: true },
     {
       text:
-        " shipping real-time fintech systems that other teams depend on. I like the part of engineering that sits next to the user — understanding the workflow, scoping the problem, and delivering something that holds up in production. ",
+        " before reaching account data. I gathered requirements with a product manager and the specialists themselves, then demoed each user scenario to business stakeholders.",
     },
-    { text: "AWS certified", strong: true },
-    { text: ", " },
-    { text: "UMD CS grad", strong: true },
-    { text: ", targeting Solutions / Forward Deployed Engineering roles in NYC." },
   ],
-  chips: ["Python", "React.js", "Java", "Kafka", "AWS", "OpenShift", "Flask", "Oracle SQL", "Docker", "Spring Boot"],
+  resume: { label: "Download resume", href: "/Nikhil_Kotta_Resume.pdf", fileName: "Nikhil_Kotta_Resume.pdf" },
+  projectsCta: { label: "See projects", href: "#projects" },
 };
 
 export const about = {
