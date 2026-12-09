@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { profile } from "./data/content";
 
 export const metadata: Metadata = {
-  title: "Nikhil Kotta — Software Engineer",
-  description: "Software engineer with 3 years of experience in full-stack development, cloud computing, and fintech at Fiserv. AWS Certified.",
+  title: profile.metaTitle,
+  description: profile.metaDescription,
 };
 
 export default function RootLayout({

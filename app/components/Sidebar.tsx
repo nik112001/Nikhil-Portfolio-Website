@@ -1,14 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-
-const navItems = [
-  { num: "00", label: "Home", href: "#hero" },
-  { num: "01", label: "About", href: "#about" },
-  { num: "02", label: "Skills", href: "#skills" },
-  { num: "03", label: "Experience", href: "#experience" },
-  { num: "04", label: "Contact", href: "#contact" },
-];
+import { nav, profile, contact } from "../data/content";
 
 export default function Sidebar() {
   const [activeSection, setActiveSection] = useState("hero");
@@ -33,19 +26,19 @@ export default function Sidebar() {
     <aside className="sidebar">
       <div>
         <div className="sidebar-logo">
-          Nikhil <span>Kotta</span>
+          {profile.firstName} <span>{profile.lastName}</span>
         </div>
-        <div className="sidebar-role">Software Engineer</div>
+        <div className="sidebar-role">{profile.sidebarRole}</div>
       </div>
 
       <div className="sidebar-status">
         <div className="status-dot" />
-        <span className="status-text">Open to work</span>
+        <span className="status-text">{profile.status}</span>
       </div>
 
       <div className="nav-label">Navigation</div>
       <ul className="sidebar-nav">
-        {navItems.map((item) => (
+        {nav.map((item) => (
           <li key={item.href}>
             <a
               href={item.href}
@@ -59,28 +52,20 @@ export default function Sidebar() {
       </ul>
 
       <div className="sidebar-bottom">
-        <a href="mailto:nikhilkotta20@gmail.com" className="sidebar-contact-link">
-          ✉ nikhilkotta20@gmail.com
-        </a>
-        <a href="tel:6095981676" className="sidebar-contact-link">
-          ✆ 609-598-1676
-        </a>
-        <a
-          href="https://www.linkedin.com/in/nikhil-kotta-85872019b"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="sidebar-contact-link"
-        >
-          in LinkedIn
-        </a>
-        <a
-          href="https://github.com/nik112001"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="sidebar-contact-link"
-        >
-          ⌥ GitHub
-        </a>
+        {contact.links.map((link) => {
+          const external = link.href.startsWith("http");
+          return (
+            <a
+              key={link.type}
+              href={link.href}
+              className="sidebar-contact-link"
+              target={external ? "_blank" : undefined}
+              rel={external ? "noopener noreferrer" : undefined}
+            >
+              {link.icon} {external ? link.type : link.val}
+            </a>
+          );
+        })}
       </div>
     </aside>
   );
