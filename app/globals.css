@@ -369,6 +369,13 @@ body {
 }
 .skill-block:hover .skill-tag { color: var(--text); }
 
+/* ── PROJECTS (reuses skill-block styles) ── */
+.project-card { display: block; color: inherit; text-decoration: none; }
+.project-card .skill-title { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; text-transform: none; }
+.project-status { letter-spacing: 0.06em; text-transform: uppercase; }
+.project-desc { font-size: 13px; line-height: 1.6; color: var(--muted); margin-bottom: 16px; }
+.project-card:hover .project-desc { color: var(--text); }
+
 /* ── EXPERIENCE ── */
 .exp-list { display: flex; flex-direction: column; gap: 2px; }
 
