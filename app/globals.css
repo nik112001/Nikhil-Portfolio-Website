@@ -7,8 +7,8 @@
   --bg3:     #1c1c21;
   --border:  rgba(255,255,255,0.07);
   --text:    #e8e6e1;
-  --muted:   #666370;
-  --subtle:  #3a3840;
+  --muted:   #a8a4b0;  /* was #666370 (3.3:1); now ~8:1 on --bg, passes WCAG AA */
+  --subtle:  #7d7987;  /* was #3a3840 (1.7:1); now ~4.6:1 for small labels */
   --accent:  #a78bfa;
   --green:   #34d399;
   --sidebar: 260px;
@@ -552,6 +552,7 @@ footer p { font-family: 'Fira Code', monospace; font-size: 11px; color: var(--mu
   .hero-headline { margin-bottom: 24px; }
   .about-body { grid-template-columns: 1fr; gap: 32px; }
   .skills-body { grid-template-columns: 1fr 1fr; }
+  .projects-body { grid-template-columns: 1fr; }  /* one project per row on phones */
   .exp-item { grid-template-columns: 1fr; gap: 16px; }
   .clink-big-val { font-size: 18px; }
   footer { padding: 20px 24px; }

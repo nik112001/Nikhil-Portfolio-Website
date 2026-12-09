@@ -84,12 +84,13 @@ export const about = {
 };
 
 export const skills = [
-  { title: "Languages", tags: ["Python", "JavaScript", "Java", "C / C++", "Ruby", "Swift", "R", "MATLAB"] },
-  { title: "Frontend", tags: ["React.js", "Redux", "Material-UI", "Axios", "HTML5", "CSS3"] },
-  { title: "Backend", tags: ["Flask", "Spring Boot", "SQLAlchemy", "Celery", "Kafka", "REST APIs"] },
-  { title: "Cloud & DevOps", tags: ["AWS", "Azure", "OpenShift", "Docker", "Jenkins", "CI/CD", "Fortify"] },
+  // Only skills Nikhil would defend in an interview (trimmed Dec 2026)
+  { title: "Languages", tags: ["Java", "Python", "TypeScript / JavaScript", "SQL"] },
+  { title: "Frontend", tags: ["React", "Angular", "Redux", "Material-UI"] },
+  { title: "Backend", tags: ["Spring Boot", "Flask", "SQLAlchemy", "Kafka", "REST APIs"] },
+  { title: "Cloud & DevOps", tags: ["AWS", "OpenShift", "Docker", "Jenkins", "Spinnaker", "CI/CD"] },
   { title: "Databases", tags: ["Oracle SQL", "MySQL", "SQL Server"] },
-  { title: "Concepts", tags: ["Microservices", "OOP", "Data Encryption", "Agile / Scrum", "JIRA"] },
+  { title: "Practices", tags: ["RBAC", "Production support", "Splunk alerting", "Fortify / Sonatype", "Agile / Scrum"] },
 ];
 
 export type ExperienceItem = {
@@ -161,8 +162,22 @@ export type Project = {
   repo: string;
 };
 
-// Order = display order. Put the strongest SE/FDE story first.
+// Order = display order. Lead with a finished project, not an in-progress one.
 export const projects: Project[] = [
+  {
+    name: "ecfp-outlook-addin",
+    description:
+      "Email Carbon Footprint (eCFP) Outlook add-in POC: per-email footprint on read, live estimate while composing, and cumulative tracking with thresholds and badges — all client-side.",
+    tags: ["TypeScript", "React", "Office.js", "Microsoft Graph"],
+    repo: "https://github.com/nik112001/ecfp-outlook-addin",
+  },
+  {
+    name: "Face-Auth-App",
+    description:
+      "Passwordless facial-recognition login: React front end, Flask API, OpenCV face detection, and JWT-issued sessions.",
+    tags: ["React", "Flask", "OpenCV", "JWT"],
+    repo: "https://github.com/nik112001/Face-Auth-App",
+  },
   {
     name: "hcp-event-tracker",
     status: "In progress",
@@ -178,20 +193,6 @@ export const projects: Project[] = [
       "End-to-end equity research platform on Databricks: Delta Live Tables medallion pipelines over market data, filings, and news, with Power BI reporting and Mosaic AI agents for natural-language research.",
     tags: ["Databricks", "Delta Live Tables", "Power BI", "Python"],
     repo: "https://github.com/nik112001/equity-research-platform",
-  },
-  {
-    name: "ecfp-outlook-addin",
-    description:
-      "Email Carbon Footprint (eCFP) Outlook add-in POC: per-email footprint on read, live estimate while composing, and cumulative tracking with thresholds and badges — all client-side.",
-    tags: ["TypeScript", "React", "Office.js", "Microsoft Graph"],
-    repo: "https://github.com/nik112001/ecfp-outlook-addin",
-  },
-  {
-    name: "Face-Auth-App",
-    description:
-      "Passwordless facial-recognition login: React front end, Flask API, OpenCV face detection, and JWT-issued sessions.",
-    tags: ["React", "Flask", "OpenCV", "JWT"],
-    repo: "https://github.com/nik112001/Face-Auth-App",
   },
   {
     name: "NodalExchangeProject",
