@@ -16,7 +16,7 @@ const delays = ["", "d1", "d2"];
 
 export default function Home() {
   return (
-    <div style={{ display: "flex", minHeight: "100vh" }}>
+    <div className="layout">
       <Sidebar />
 
       <main className="main">

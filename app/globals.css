@@ -522,8 +522,12 @@ footer p { font-family: 'Fira Code', monospace; font-size: 11px; color: var(--mu
 .d2 { transition-delay: 0.16s; }
 
 /* ── MOBILE ── */
+.layout { display: flex; min-height: 100vh; }
+
 @media (max-width: 900px) {
   body { flex-direction: column; }
+  .layout { flex-direction: column; }
+  .main { min-width: 0; width: 100%; }
   .sidebar { width: 100%; min-height: auto; position: relative; flex-direction: row; flex-wrap: wrap; padding: 20px 24px; gap: 16px; }
   .sidebar-nav { flex-direction: row; flex-wrap: wrap; margin-bottom: 0; }
   .sidebar-nav a { padding: 6px 12px; }
