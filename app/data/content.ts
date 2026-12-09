@@ -210,7 +210,6 @@ export const contact = {
     "Open to Solutions Engineer and Forward Deployed Engineer roles in New York. If you have a customer problem worth building for, I'd love to hear about it.",
   links: [
     { type: "Email", val: "nikhilkotta20@gmail.com", href: "mailto:nikhilkotta20@gmail.com", icon: "✉" },
-    { type: "Phone", val: "609-598-1676", href: "tel:6095981676", icon: "✆" },
     { type: "LinkedIn", val: "nikhil-kotta", href: "https://www.linkedin.com/in/nikhil-kotta-85872019b", icon: "in" },
     { type: "GitHub", val: "nik112001", href: "https://github.com/nik112001", icon: "⌥" },
   ],
