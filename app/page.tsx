@@ -108,7 +108,7 @@ export default function Home() {
           <div className="section-h">
             What I&apos;m <em>building</em>
           </div>
-          <div className="skills-body">
+          <div className="skills-body projects-body">
             {projects.map((proj, i) => (
               <RevealWrapper key={proj.name} delay={delays[i % 3]}>
                 <a
