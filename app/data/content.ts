@@ -23,7 +23,7 @@ export const hero = {
   // Line under the name: who he is right now
   intro: "Software Engineer II at JPMorgan Chase, previously four years at Fiserv. Looking for Solutions and Forward Deployed Engineering roles in New York.",
   // Main headline (the h1)
-  headline: "I scope messy workflows with the people who run them, then build and ship the system.",
+  headline: "Full-stack software engineer building production applications in financial services.",
   // One proof line, taken from the resume. Keep it truthful to resume-current.md.
   proof: [
     { text: "At JPMorgan Chase I built role-based access for the " },
