@@ -4,7 +4,7 @@
 // See docs/UPDATING.md for the update checklist.
 // ─────────────────────────────────────────────────────────────
 
-export const lastUpdated = "December 2026";
+export const lastUpdated = "January 2027";
 
 export const profile = {
   firstName: "Nikhil",
@@ -182,8 +182,8 @@ export const projects: Project[] = [
     name: "hcp-event-tracker",
     status: "In progress",
     description:
-      "Loop 1: a pharma HCP speaker-event workflow — speaker contracting, cost capture, and Sunshine Act / Open Payments spend reporting, scoped to one event with synthetic data.",
-    tags: ["Workflow app", "Compliance", "Discovery-led"],
+      "Loop 1: a pharma HCP speaker-event workflow — speaker contracting, cost capture, and Sunshine Act / Open Payments spend reporting, scoped to one event with synthetic data. Session 1 done: data model, seeded demo event, and FastAPI + SQLAlchemy backend.",
+    tags: ["Workflow app", "Compliance", "FastAPI", "Discovery-led"],
     repo: "https://github.com/nik112001/hcp-event-tracker",
   },
   {
